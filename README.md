@@ -93,7 +93,7 @@ Interactive API documentation is served at `/docs` when the backend is running.
 ## Architecture
 
 <p align="center">
-  <img src="docs/images/architecture.png" alt="System architecture diagram" width="800"/>
+  <img src="docs/images/architecture.png" alt="System architecture diagram" width="700"/>
   <br/><em>System architecture — Nginx edge, FastAPI application, ML/data infrastructure, and observability.</em>
 </p>
 
