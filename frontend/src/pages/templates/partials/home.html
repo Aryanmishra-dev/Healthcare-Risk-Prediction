@@ -1,11 +1,11 @@
 <div class="flex flex-col w-full font-body">
 
     <!-- 1. Hero Section -->
-    <section id="hero" class="relative w-full bg-brand-navy min-h-[900px] flex items-center justify-center px-4 md:px-20 py-24 overflow-hidden scroll-mt-20">
+    <section id="hero" class="relative w-full bg-gradient-to-br from-slate-50 via-cyan-50 to-sky-100 min-h-[900px] flex items-center justify-center px-4 md:px-20 py-24 overflow-hidden scroll-mt-20">
         <!-- Background Pattern -->
-        <div class="absolute inset-0 z-0 w-full h-full opacity-85">
+        <div class="absolute inset-0 z-0 w-full h-full opacity-30">
             <img src="/static/images/hero_bg_pattern.jpg" alt="" class="absolute inset-0 w-full h-full object-cover" />
-            <div class="absolute inset-0 w-full h-full bg-brand-navy/85"></div>
+            <div class="absolute inset-0 w-full h-full bg-gradient-to-br from-white/60 to-cyan-50/60"></div>
         </div>
 
         <div class="relative z-10 max-w-[1280px] w-full flex flex-col lg:flex-row gap-16 lg:gap-8 items-center justify-between">
@@ -16,10 +16,10 @@
 
                 <!-- Titles -->
                 <div class="flex flex-col gap-5">
-                    <h1 class="text-slate-50 font-display font-extrabold text-5xl md:text-[64px] leading-[1.1]">
+                    <h1 class="text-slate-900 font-display font-extrabold text-5xl md:text-[64px] leading-[1.1]">
                         Predict Your Health Risk in Minutes
                     </h1>
-                    <p class="text-slate-400 text-lg leading-relaxed max-w-[650px]">
+                    <p class="text-slate-600 text-lg leading-relaxed max-w-[650px]">
                         Answer a few simple clinical questions and receive instant, state-of-the-art AI-powered risk evaluations for Diabetes, Heart Disease, and Lung Cancer. Free, secure, and private.
                     </p>
                 </div>
@@ -30,8 +30,8 @@
                         <span class="text-slate-50 font-bold text-base">Start Free Health Check</span>
                         <span class="material-symbols-outlined text-slate-50 text-[18px]">gpp_maybe</span>
                     </a>
-                    <a href="/how-it-works" onclick="switchTab('how-it-works');return false" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700 bg-transparent px-6 py-4 transition-colors hover:bg-slate-800">
-                        <span class="text-slate-50 font-semibold text-base">How It Works</span>
+                    <a href="/how-it-works" onclick="switchTab('how-it-works');return false" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white/80 px-6 py-4 transition-colors hover:bg-white">
+                        <span class="text-slate-700 font-semibold text-base">How It Works</span>
                         <span class="material-symbols-outlined text-slate-400 text-[18px]">play_circle</span>
                     </a>
                 </div>
@@ -39,22 +39,22 @@
                 <!-- Quick Stats -->
                 <div class="flex flex-col sm:flex-row gap-6 mt-5">
                     <!-- Stat 1 -->
-                    <div class="flex-1 bg-gray-900 border border-slate-800 rounded-xl p-5 flex flex-col gap-1">
+                    <div class="flex-1 bg-white border border-slate-200 shadow-sm rounded-xl p-5 flex flex-col gap-1">
                         <span class="text-brand-cyan font-display font-extrabold text-[28px] leading-tight">3</span>
-                        <span class="text-slate-50 font-bold text-sm">Disease Models</span>
-                        <span class="text-slate-400 text-xs">Highly Tuned ML</span>
+                        <span class="text-slate-800 font-bold text-sm">Disease Models</span>
+                        <span class="text-slate-500 text-xs">Highly Tuned ML</span>
                     </div>
                     <!-- Stat 2 -->
-                    <div class="flex-1 bg-gray-900 border border-slate-800 rounded-xl p-5 flex flex-col gap-1">
+                    <div class="flex-1 bg-white border border-slate-200 shadow-sm rounded-xl p-5 flex flex-col gap-1">
                         <span class="text-brand-cyan font-display font-extrabold text-[28px] leading-tight">99.8%</span>
-                        <span class="text-slate-50 font-bold text-sm">Accuracy Index</span>
-                        <span class="text-slate-400 text-xs">Validated Data</span>
+                        <span class="text-slate-800 font-bold text-sm">Accuracy Index</span>
+                        <span class="text-slate-500 text-xs">Validated Data</span>
                     </div>
                     <!-- Stat 3 -->
-                    <div class="flex-1 bg-gray-900 border border-slate-800 rounded-xl p-5 flex flex-col gap-1">
+                    <div class="flex-1 bg-white border border-slate-200 shadow-sm rounded-xl p-5 flex flex-col gap-1">
                         <span class="text-brand-cyan font-display font-extrabold text-[28px] leading-tight">100%</span>
-                        <span class="text-slate-50 font-bold text-sm">Secure & Encrypted</span>
-                        <span class="text-slate-400 text-xs">Zero Cloud Logs</span>
+                        <span class="text-slate-800 font-bold text-sm">Secure & Encrypted</span>
+                        <span class="text-slate-500 text-xs">Zero Cloud Logs</span>
                     </div>
                 </div>
 
@@ -183,55 +183,55 @@
     </section>
 
     <!-- 3. How It Works Section -->
-    <section class="bg-brand-navy px-4 md:px-20 py-24 flex justify-center">
+    <section class="bg-slate-50 border-y border-slate-200 px-4 md:px-20 py-24 flex justify-center">
         <div class="max-w-[1280px] w-full flex flex-col gap-12">
             <!-- Header -->
             <div class="flex flex-col items-center text-center gap-3">
                 <span class="text-brand-cyan font-mono text-xs font-bold uppercase tracking-wider">Workflow</span>
-                <h2 class="text-slate-50 font-display font-extrabold text-3xl md:text-[36px]">How It Works</h2>
-                <p class="text-slate-400 text-base max-w-[600px]">Get detailed diagnostic screening in four seamless steps. No credit card required.</p>
+                <h2 class="text-slate-900 font-display font-extrabold text-3xl md:text-[36px]">How It Works</h2>
+                <p class="text-slate-600 text-base max-w-[600px]">Get detailed diagnostic screening in four seamless steps. No credit card required.</p>
             </div>
 
             <!-- Steps Flow -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
                 <!-- Step 1 -->
-                <div class="bg-gray-900 border border-slate-800 rounded-2xl p-6 flex flex-col gap-4">
+                <div class="bg-white border border-slate-200 shadow-sm rounded-2xl p-6 flex flex-col gap-4">
                     <div class="bg-brand-cyan/10 rounded-full w-8 h-8 flex items-center justify-center">
                         <span class="text-brand-cyan font-mono text-sm font-bold">01</span>
                     </div>
                     <div class="flex flex-col gap-1.5">
-                        <h4 class="text-slate-50 font-display font-bold text-lg">Select Target Model</h4>
-                        <p class="text-slate-400 text-sm leading-relaxed">Choose Diabetes, Heart Disease, or Pulmonary analysis based on your screening focus.</p>
+                        <h4 class="text-slate-900 font-display font-bold text-lg">Select Target Model</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed">Choose Diabetes, Heart Disease, or Pulmonary analysis based on your screening focus.</p>
                     </div>
                 </div>
                 <!-- Step 2 -->
-                <div class="bg-gray-900 border border-slate-800 rounded-2xl p-6 flex flex-col gap-4">
+                <div class="bg-white border border-slate-200 shadow-sm rounded-2xl p-6 flex flex-col gap-4">
                     <div class="bg-brand-cyan/10 rounded-full w-8 h-8 flex items-center justify-center">
                         <span class="text-brand-cyan font-mono text-sm font-bold">02</span>
                     </div>
                     <div class="flex flex-col gap-1.5">
-                        <h4 class="text-slate-50 font-display font-bold text-lg">Input Clinical Parameters</h4>
-                        <p class="text-slate-400 text-sm leading-relaxed">Provide details such as metrics, lifestyle variables, and historical medical patterns.</p>
+                        <h4 class="text-slate-900 font-display font-bold text-lg">Input Clinical Parameters</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed">Provide details such as metrics, lifestyle variables, and historical medical patterns.</p>
                     </div>
                 </div>
                 <!-- Step 3 -->
-                <div class="bg-gray-900 border border-slate-800 rounded-2xl p-6 flex flex-col gap-4">
+                <div class="bg-white border border-slate-200 shadow-sm rounded-2xl p-6 flex flex-col gap-4">
                     <div class="bg-brand-cyan/10 rounded-full w-8 h-8 flex items-center justify-center">
                         <span class="text-brand-cyan font-mono text-sm font-bold">03</span>
                     </div>
                     <div class="flex flex-col gap-1.5">
-                        <h4 class="text-slate-50 font-display font-bold text-lg">Analyze Anonymously</h4>
-                        <p class="text-slate-400 text-sm leading-relaxed">Our advanced ML models process your details in memory securely, without logging data.</p>
+                        <h4 class="text-slate-900 font-display font-bold text-lg">Analyze Anonymously</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed">Our advanced ML models process your details in memory securely, without logging data.</p>
                     </div>
                 </div>
                 <!-- Step 4 -->
-                <div class="bg-gray-900 border border-slate-800 rounded-2xl p-6 flex flex-col gap-4">
+                <div class="bg-white border border-slate-200 shadow-sm rounded-2xl p-6 flex flex-col gap-4">
                     <div class="bg-brand-cyan/10 rounded-full w-8 h-8 flex items-center justify-center">
                         <span class="text-brand-cyan font-mono text-sm font-bold">04</span>
                     </div>
                     <div class="flex flex-col gap-1.5">
-                        <h4 class="text-slate-50 font-display font-bold text-lg">Obtain Risk Report</h4>
-                        <p class="text-slate-400 text-sm leading-relaxed">Receive a comprehensive probabilistic threat assessment and helpful advisory guide.</p>
+                        <h4 class="text-slate-900 font-display font-bold text-lg">Obtain Risk Report</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed">Receive a comprehensive probabilistic threat assessment and helpful advisory guide.</p>
                     </div>
                 </div>
             </div>
