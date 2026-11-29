@@ -6,18 +6,19 @@
 
 <p align="center">
   <strong>Clinical risk prediction platform for Diabetes, Heart Disease, and Lung Cancer.</strong><br/>
-  FastAPI backend · XGBoost models · SHAP explainability · MLOps observability
+  FastAPI · XGBoost · SHAP explainability · HTMX UI · MLOps observability
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
-  <a href="backend/requirements.txt"><img src="https://img.shields.io/badge/python-3.11-blue.svg" alt="Python 3.11"></a>
-  <a href="Dockerfile"><img src="https://img.shields.io/badge/docker-ready-blue.svg" alt="Docker"></a>
-  <a href="deployment/kubernetes/healthpredict"><img src="https://img.shields.io/badge/kubernetes-helm-blue.svg" alt="Kubernetes"></a>
-  <a href="CODE_OF_CONDUCT.md"><img src="https://img.shields.io/badge/code%20of%20conduct-contributor%20covenant-ff69b4.svg" alt="Code of Conduct"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="License: MIT"></a>
+  <a href="backend/requirements.txt"><img src="https://img.shields.io/badge/python-3.11-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python 3.11"></a>
+  <a href="Dockerfile"><img src="https://img.shields.io/badge/docker-ready-2496ed?style=flat-square&logo=docker&logoColor=white" alt="Docker"></a>
+  <a href="deployment/kubernetes/healthpredict"><img src="https://img.shields.io/badge/kubernetes-helm-326ce5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"></a>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/code%20style-black-000?style=flat-square" alt="Code style: Black"></a>
+  <a href="CODE_OF_CONDUCT.md"><img src="https://img.shields.io/badge/contributor%20covenant-2.1-ff69b4?style=flat-square" alt="Code of Conduct"></a>
 </p>
 
-> **Medical disclaimer:** HealthPredict AI provides educational decision support only. It is not a medical device, does not provide diagnoses, and must not replace professional clinical judgment. All API responses include this disclaimer.
+> ⚠️ **Medical disclaimer:** HealthPredict AI provides educational decision support only. It is **not** a medical device, does not provide diagnoses, and must not replace professional clinical judgment. All API responses include this disclaimer.
 
 ---
 
@@ -28,6 +29,8 @@
 - [Architecture](#architecture)
 - [Project Structure](#project-structure)
 - [Getting Started](#getting-started)
+  - [Quick start (Docker)](#quick-start-docker)
+  - [Local development](#local-development)
 - [Configuration](#configuration)
 - [API Reference](#api-reference)
 - [Machine Learning](#machine-learning)
@@ -46,8 +49,8 @@ HealthPredict AI is an end-to-end web platform that estimates patient risk for t
 
 It combines:
 
-- A **FastAPI + HTMX web application** with server-rendered pages and a versioned JSON REST API (`/api/v1`)
-- **XGBoost classifiers** with probability calibration and SHAP explanations
+- A **FastAPI + HTMX web application** with a clean light-themed UI, server-rendered pages, and a versioned JSON REST API (`/api/v1`)
+- **XGBoost classifiers** with probability calibration and SHAP explanations rendered per prediction
 - **Clinical document ingestion** (PDF / image → OCR → entity extraction → form auto-fill)
 - **Enterprise foundations**: JWT + API-key auth, multi-tenancy, audit logging, rate limiting, Prometheus/Grafana observability
 - **Deployment targets**: Docker Compose, Kubernetes (Helm), Terraform (AWS), and Render
@@ -213,12 +216,20 @@ Healthcare-Risk-Prediction/
   - macOS: `brew install tesseract`
   - Debian/Ubuntu: `sudo apt-get install tesseract-ocr`
 
-### 1. Clone and install
+### Quick start (Docker)
 
 ```bash
 git clone https://github.com/theogengineer/Healthcare-Risk-Prediction.git
 cd Healthcare-Risk-Prediction
+cp .env.example .env          # fill in JWT_SECRET_KEY and DEV_API_KEY
+docker compose -f deployment/docker/docker-compose.yml up -d --build
+```
 
+Open <http://localhost:8000>. API docs at <http://localhost:8000/docs>.
+
+### Local development
+
+```bash
 python -m venv .venv
 source .venv/bin/activate
 
